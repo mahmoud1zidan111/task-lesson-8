@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Ku8u8Tx8b8lLm9V7mS7wYfM7e4z9h8VqLqJ9AxkJzV9KZzjv5FZz1YUZzKfJ6yP6QOvGghQZ1Z7xXJ7mJz9zOw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <title>task-8</title>
+  </head>
+  <body>
+    <header>
+      <!-- top small info bar -->
+      <div class="top-bar">
+        <div class="top-left">
+          <i class="fa-solid fa-location-dot"></i> Store Location: Lincoln- 344,
+          Illinois, Chicago, USA
+        </div>
+        <div class="top-right">
+          Eng &nbsp; | &nbsp; USD &nbsp; | &nbsp; Sign In / Sign Up
+        </div>
+      </div>
+
+      <!-- main header: logo, search, icons -->
+      <div class="main-header">
+        <div class="logo">
+          <i class="fa-solid fa-seedling"></i>
+          <h1>Ecobazar</h1>
+        </div>
+
+        <div class="search-area">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" placeholder="Search" />
+          <button class="search-btn">Search</button>
+        </div>
+
+        <div class="icons-area">
+          <i class="fa-regular fa-heart"></i>
+          <div class="cart">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <div class="cart-text">
+              <p>Shopping cart:</p>
+              <p>$57.00</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- dark menu bar -->
+      <nav class="menu-bar">
+        <ul class="menu-list">
+          <li>Home</li>
+          <li>Shop</li>
+          <li>Pages</li>
+          <li>Blog</li>
+          <li>About Us</li>
+          <li>Contact Us</li>
+        </ul>
+        <div class="phone">
+          <i class="fa-solid fa-phone"></i> (219) 555-0114
+        </div>
+      </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <div class="hero-image">
+            <img
+              src="images/0c993fa1e3446b7d29575d3d991b00a479103bab.jpg"
+              alt="woman with basket"
+            />
+            <div class="hero-content">
+              <h2>Fresh & Healthy<br />Organic Food</h2>
+              <p class="sale">Sale up to <span class="badge">30% OFF</span></p>
+              <p class="muted">Free shipping on all your order.</p>
+              <button class="cta">
+                Shop now <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="card card-top">
+            <div class="card-media">
+              <img
+                src="images/1a38ed3e9aabb671cc35be935fcff80a3b3c0f69.jpg"
+                alt="summer sale"
+              />
+              <div class="card-text">
+                <h4>SUMMER SALE</h4>
+                <p class="big">75% OFF</p>
+                <a href="#">Shop Now &rarr;</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="card card-bottom">
+            <div class="card-media">
+              <img
+                src="images/a4634113f6d6a27ca8a91430a85ffc7700edf9ab.jpg"
+                alt="special products"
+              />
+              <div class="card-text dark">
+                <h4>BEST DEAL</h4>
+                <p class="big">Special Products<br />Deal of the Month</p>
+                <a href="#">Shop Now &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- features bar -->
+      <div class="features">
+        <div class="features-inner">
+          <div class="feature">
+            <i class="fa-solid fa-truck"></i>
+            <div>
+              <strong>Free Shipping</strong>
+              <p class="muted">Free shipping on all your order</p>
+            </div>
+          </div>
+          <div class="feature">
+            <i class="fa-solid fa-headset"></i>
+            <div>
+              <strong>Customer Support 24/7</strong>
+              <p class="muted">Instant access to Support</p>
+            </div>
+          </div>
+          <div class="feature">
+            <i class="fa-solid fa-shield-halved"></i>
+            <div>
+              <strong>100% Secure Payment</strong>
+              <p class="muted">We ensure your money is save</p>
+            </div>
+          </div>
+          <div class="feature">
+            <i class="fa-solid fa-box-open"></i>
+            <div>
+              <strong>Money-Back Guarantee</strong>
+              <p class="muted">30 Days Money-Back Guarantee</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest News moved to page end -->
+
+    <!-- POPULAR CATEGORIES -->
+    <section class="categories">
+      <div class="container">
+        <div class="section-head">
+          <h2>Popular Categories</h2>
+          <a class="view-all" href="#">View All &rarr;</a>
+        </div>
+
+        <div class="categories-grid">
+          <!-- using the same fruit image for all cards as requested -->
+          <div class="category-card">
+            <div class="thumb">
+              <img
+                src="images/55885282b88b0bbd35c42aace99ece1952e250fc.png"
+                alt="category"
+              />
+            </div>
+            <p>Fresh Vegetables</p>
+          </div>
+          <div class="category-card">
+            <div class="thumb">
+              <img
+                src="images/55885282b88b0bbd35c42aace99ece1952e250fc.png"
+                alt="category"
+              />
+            </div>
+            <p>Meat & Fish</p>
+          </div>
+          <div class="category-card">
+            <div class="thumb">
+              <img
+                src="images/55885282b88b0bbd35c42aace99ece1952e250fc.png"
+                alt="category"
+              />
+            </div>
+            <p>Snacks</p>
+          </div>
+          <div class="category-card">
+            <div class="thumb">
+              <img
+                src="images/55885282b88b0bbd35c42aace99ece1952e250fc.png"
+                alt="category"
+              />
+            </div>
+            <p>Beverages</p>
+          </div>
+          <div class="category-card">
+            <div class="thumb">
+              <img
+                src="images/55885282b88b0bbd35c42aace99ece1952e250fc.png"
+                alt="category"
+              />
+            </div>
+            <p>Beauty & Health</p>
+          </div>
+          <div class="category-card">
+            <div class="thumb">
+              <img
+                src="images/55885282b88b0bbd35c42aace99ece1952e250fc.png"
+                alt="category"
+              />
+            </div>
+            <p>Bread & Bakery</p>
+          </div>
+          <div class="category-card">
+            <div class="thumb">
+              <img
+                src="images/55885282b88b0bbd35c42aace99ece1952e250fc.png"
+                alt="category"
+              />
+            </div>
+            <p>Baking Needs</p>
+          </div>
+          <div class="category-card">
+            <div class="thumb">
+              <img
+                src="images/55885282b88b0bbd35c42aace99ece1952e250fc.png"
+                alt="category"
+              />
+            </div>
+            <p>Cooking</p>
+          </div>
+          <div class="category-card">
+            <div class="thumb">
+              <img
+                src="images/55885282b88b0bbd35c42aace99ece1952e250fc.png"
+                alt="category"
+              />
+            </div>
+            <p>Diabetic Food</p>
+          </div>
+          <div class="category-card">
+            <div class="thumb">
+              <img
+                src="images/55885282b88b0bbd35c42aace99ece1952e250fc.png"
+                alt="category"
+              />
+            </div>
+            <p>Dish Detergents</p>
+          </div>
+          <div class="category-card">
+            <div class="thumb">
+              <img
+                src="images/55885282b88b0bbd35c42aace99ece1952e250fc.png"
+                alt="category"
+              />
+            </div>
+            <p>Oil</p>
+          </div>
+          <div class="category-card">
+            <div class="thumb">
+              <img
+                src="images/55885282b88b0bbd35c42aace99ece1952e250fc.png"
+                alt="category"
+              />
+            </div>
+            <p>Others</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POPULAR PRODUCTS -->
+    <section class="products">
+      <div class="container">
+        <div class="section-head">
+          <h2>Popular Products</h2>
+          <a class="view-all" href="#">View All &rarr;</a>
+        </div>
+
+        <div class="products-grid">
+          <!-- Example product cards (reusing images present in images/) -->
+          <div class="product-card">
+            <div class="prod-media">
+              <img src="images/green apple.jpg" alt="Green Apple" />
+              <span class="badge sale">Sale 50%</span>
+              <div class="prod-actions">
+                <i class="fa-regular fa-heart"></i>
+                <i class="fa-regular fa-eye"></i>
+                <i class="fa-solid fa-bag-shopping"></i>
+              </div>
+            </div>
+            <div class="prod-info">
+              <h4>Green Apple</h4>
+              <div class="price">
+                <span class="current">$14.99</span>
+                <span class="old">$20.99</span>
+              </div>
+              <div class="rating">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-regular fa-star"></i
+                ><span class="rating-value">4.5</span>
+              </div>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="prod-media">
+              <img src="images/green apple.jpg" alt="Green Apple" />
+              <span class="badge sale">Sale 50%</span>
+              <div class="prod-actions">
+                <i class="fa-regular fa-heart"></i>
+                <i class="fa-regular fa-eye"></i>
+                <i class="fa-solid fa-bag-shopping"></i>
+              </div>
+            </div>
+            <div class="prod-info">
+              <h4>Green Apple</h4>
+              <div class="price">
+                <span class="current">$14.99</span>
+                <span class="old">$20.99</span>
+              </div>
+              <div class="rating">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-regular fa-star"></i
+                ><span class="rating-value">4.5</span>
+              </div>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="prod-media">
+              <img src="images/green apple.jpg" alt="Green Apple" />
+              <span class="badge sale">Sale 50%</span>
+              <div class="prod-actions">
+                <i class="fa-regular fa-heart"></i>
+                <i class="fa-regular fa-eye"></i>
+                <i class="fa-solid fa-bag-shopping"></i>
+              </div>
+            </div>
+            <div class="prod-info">
+              <h4>Green Apple</h4>
+              <div class="price">
+                <span class="current">$14.99</span>
+                <span class="old">$20.99</span>
+              </div>
+              <div class="rating">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-regular fa-star"></i
+                ><span class="rating-value">4.5</span>
+              </div>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="prod-media">
+              <img src="images/green apple.jpg" alt="Green Apple" />
+              <span class="badge sale">Sale 50%</span>
+              <div class="prod-actions">
+                <i class="fa-regular fa-heart"></i>
+                <i class="fa-regular fa-eye"></i>
+                <i class="fa-solid fa-bag-shopping"></i>
+              </div>
+            </div>
+            <div class="prod-info">
+              <h4>Green Apple</h4>
+              <div class="price">
+                <span class="current">$14.99</span>
+                <span class="old">$20.99</span>
+              </div>
+              <div class="rating">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-regular fa-star"></i
+                ><span class="rating-value">4.5</span>
+              </div>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="prod-media">
+              <img src="images/green apple.jpg" alt="Green Apple" />
+              <span class="badge sale">Sale 50%</span>
+              <div class="prod-actions">
+                <i class="fa-regular fa-heart"></i>
+                <i class="fa-regular fa-eye"></i>
+                <i class="fa-solid fa-bag-shopping"></i>
+              </div>
+            </div>
+            <div class="prod-info">
+              <h4>Green Apple</h4>
+              <div class="price">
+                <span class="current">$14.99</span>
+                <span class="old">$20.99</span>
+              </div>
+              <div class="rating">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-regular fa-star"></i
+                ><span class="rating-value">4.5</span>
+              </div>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="prod-media">
+              <img src="images/green apple.jpg" alt="Green Apple" />
+              <span class="badge sale">Sale 50%</span>
+              <div class="prod-actions">
+                <i class="fa-regular fa-heart"></i>
+                <i class="fa-regular fa-eye"></i>
+                <i class="fa-solid fa-bag-shopping"></i>
+              </div>
+            </div>
+            <div class="prod-info">
+              <h4>Green Apple</h4>
+              <div class="price">
+                <span class="current">$14.99</span>
+                <span class="old">$20.99</span>
+              </div>
+              <div class="rating">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-regular fa-star"></i
+                ><span class="rating-value">4.5</span>
+              </div>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="prod-media">
+              <img src="images/green apple.jpg" alt="Green Apple" />
+              <span class="badge sale">Sale 50%</span>
+              <div class="prod-actions">
+                <i class="fa-regular fa-heart"></i>
+                <i class="fa-regular fa-eye"></i>
+                <i class="fa-solid fa-bag-shopping"></i>
+              </div>
+            </div>
+            <div class="prod-info">
+              <h4>Green Apple</h4>
+              <div class="price">
+                <span class="current">$14.99</span>
+                <span class="old">$20.99</span>
+              </div>
+              <div class="rating">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-regular fa-star"></i
+                ><span class="rating-value">4.5</span>
+              </div>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="prod-media">
+              <img src="images/green apple.jpg" alt="Green Apple" />
+              <span class="badge sale">Sale 50%</span>
+              <div class="prod-actions">
+                <i class="fa-regular fa-heart"></i>
+                <i class="fa-regular fa-eye"></i>
+                <i class="fa-solid fa-bag-shopping"></i>
+              </div>
+            </div>
+            <div class="prod-info">
+              <h4>Green Apple</h4>
+              <div class="price">
+                <span class="current">$14.99</span>
+                <span class="old">$20.99</span>
+              </div>
+              <div class="rating">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-regular fa-star"></i
+                ><span class="rating-value">4.5</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- FEATURED SECTION (banner + featured products) -->
+    <section class="featured">
+      <div class="container">
+        <div class="featured-banner">
+          <img src="images/section_3.jpg" alt="featured banner" />
+          <div class="banner-content">
+            <p class="kicker">SUMMER SALE</p>
+            <h3><span class="discount">37%</span> OFF</h3>
+            <p class="muted">
+              Free on all your order, Free Shipping and 30 days money-back
+              guarantee
+            </p>
+            <button class="cta green">
+              Shop Now <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="section-head" style="margin-top: 28px">
+          <h2>Featured Products</h2>
+          <a class="view-all" href="#">View All &rarr;</a>
+        </div>
+
+        <div class="featured-grid">
+          <!-- example featured cards (use images present in images/) -->
+          <div class="product-card">
+            <div class="prod-media">
+              <img src="images/green apple.jpg" alt="Green Apple" />
+              <span class="badge sale">Sale 50%</span>
+              <div class="prod-actions">
+                <i class="fa-regular fa-heart"></i>
+                <i class="fa-regular fa-eye"></i>
+              </div>
+              <div class="card-cart">
+                <i class="fa-solid fa-bag-shopping"></i>
+              </div>
+            </div>
+            <div class="prod-info">
+              <h4>Green Apple</h4>
+              <div class="price">
+                <span class="current">$14.99</span>
+                <span class="old">$20.99</span>
+              </div>
+              <div class="rating">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-regular fa-star"></i
+                ><span class="rating-value">4.5</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="prod-media">
+              <img src="images/green apple.jpg" alt="Oranges" />
+              <div class="prod-actions">
+                <i class="fa-regular fa-heart"></i
+                ><i class="fa-regular fa-eye"></i>
+              </div>
+              <div class="card-cart">
+                <i class="fa-solid fa-bag-shopping"></i>
+              </div>
+            </div>
+            <div class="prod-info">
+              <h4>Fresh Indian Malta</h4>
+              <div class="price"><span class="current">$20.00</span></div>
+              <div class="rating">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i
+                ><i class="fa-regular fa-star"></i
+                ><i class="fa-regular fa-star"></i
+                ><span class="rating-value">3.8</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card highlight">
+            <div class="prod-media">
+              <img src="images/green apple.jpg" alt="Chinese cabbage" />
+              <div class="prod-actions">
+                <i class="fa-regular fa-heart"></i
+                ><i class="fa-regular fa-eye"></i>
+              </div>
+              <div class="card-cart green">
+                <i class="fa-solid fa-bag-shopping"></i>
+              </div>
+            </div>
+            <div class="prod-info">
+              <h4>Chinese cabbage</h4>
+              <div class="price"><span class="current">$12.00</span></div>
+              <div class="rating">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-regular fa-star"></i
+                ><span class="rating-value">4.2</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="prod-media">
+              <img src="images/green apple.jpg" alt="Lettuce" />
+              <div class="prod-actions">
+                <i class="fa-regular fa-heart"></i
+                ><i class="fa-regular fa-eye"></i>
+              </div>
+              <div class="card-cart">
+                <i class="fa-solid fa-bag-shopping"></i>
+              </div>
+            </div>
+            <div class="prod-info">
+              <h4>Green Lettuce</h4>
+              <div class="price"><span class="current">$9.00</span></div>
+              <div class="rating">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i
+                ><i class="fa-regular fa-star"></i
+                ><i class="fa-regular fa-star"></i
+                ><span class="rating-value">3.9</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="prod-media">
+              <img src="images/green apple.jpg" alt="Eggplant" />
+              <div class="prod-actions">
+                <i class="fa-regular fa-heart"></i
+                ><i class="fa-regular fa-eye"></i>
+              </div>
+              <div class="card-cart">
+                <i class="fa-solid fa-bag-shopping"></i>
+              </div>
+            </div>
+            <div class="prod-info">
+              <h4>Eggplant</h4>
+              <div class="price"><span class="current">$34.00</span></div>
+              <div class="rating">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i
+                ><i class="fa-regular fa-star"></i
+                ><i class="fa-regular fa-star"></i
+                ><span class="rating-value">3.7</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- LATEST NEWS (moved here to be last section) -->
+    <section class="latest-news">
+      <div class="container">
+        <div class="section-head">
+          <h2>Latest News</h2>
+        </div>
+
+        <div class="news-grid">
+          <article class="news-card">
+            <div class="news-media">
+              <img src="images/section-4.jpg" alt="news 1" />
+              <div class="date-badge">
+                <span class="day">18</span><small class="month">NOV</small>
+              </div>
+            </div>
+            <div class="news-body">
+              <div class="news-meta">
+                <span><i class="fa-regular fa-tag"></i> Food</span>
+                <span><i class="fa-regular fa-user"></i> By Admin</span>
+                <span><i class="fa-regular fa-comments"></i> 65 Comments</span>
+              </div>
+              <h3>
+                Curabitur porttitor orci eget neque accumsan venenatis. Nunc
+                fermentum.
+              </h3>
+              <p class="muted">
+                Read More <i class="fa-solid fa-arrow-right"></i>
+              </p>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="news-media">
+              <img src="images/section-4.jpg" alt="news 2" />
+              <div class="date-badge">
+                <span class="day">29</span><small class="month">JAN</small>
+              </div>
+            </div>
+            <div class="news-body">
+              <div class="news-meta">
+                <span><i class="fa-regular fa-tag"></i> Food</span>
+                <span><i class="fa-regular fa-user"></i> By Admin</span>
+                <span><i class="fa-regular fa-comments"></i> 65 Comments</span>
+              </div>
+              <h3>Eget lobortis lorem lacinia. Vivamus pharetra semper,</h3>
+              <p class="muted">
+                Read More <i class="fa-solid fa-arrow-right"></i>
+              </p>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="news-media">
+              <img src="images/section-4.jpg" alt="news 3" />
+              <div class="date-badge">
+                <span class="day">21</span><small class="month">FEB</small>
+              </div>
+            </div>
+            <div class="news-body">
+              <div class="news-meta">
+                <span><i class="fa-regular fa-tag"></i> Food</span>
+                <span><i class="fa-regular fa-user"></i> By Admin</span>
+                <span><i class="fa-regular fa-comments"></i> 65 Comments</span>
+              </div>
+              <h3>Maecenas blandit risus elementum mauris malesuadaad.</h3>
+              <p class="muted">
+                Read More <i class="fa-solid fa-arrow-right"></i>
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- CLIENT TESTIMONIALS (last section) -->
+    <section class="testimonials">
+      <div class="container">
+        <div class="section-head">
+          <h2>Client Testimonials</h2>
+        </div>
+
+        <div class="test-inner">
+          <div class="test-list">
+            <article class="test-card">
+              <div class="quote-mark">“</div>
+              <p>
+                pellentesque eu nibh eget mauris congue mattis mattis nec
+                tellus. Phasellus imperdiet elit eu magna dictum, bibendum
+                cursus velit sodales. Donec sed neque eget
+              </p>
+              <div class="test-footer">
+                <img src="images/pepol.jpg" alt="avatar" />
+                <div class="test-meta">
+                  <strong>Robert Fox</strong>
+                  <span class="role">Customer</span>
+                </div>
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+            </article>
+
+            <article class="test-card">
+              <div class="quote-mark">“</div>
+              <p>
+                Pellentesque eu nibh eget mauris congue mattis mattis nec
+                tellus. Phasellus imperdiet elit eu magna dictum, bibendum
+                cursus velit sodales. Donec sed neque eget
+              </p>
+              <div class="test-footer">
+                <img src="images/pepol.jpg" alt="avatar" />
+                <div class="test-meta">
+                  <strong>Dianne Russell</strong>
+                  <span class="role">Customer</span>
+                </div>
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+            </article>
+
+            <article class="test-card">
+              <div class="quote-mark">“</div>
+              <p>
+                Pellentesque eu nibh eget mauris congue mattis mattis nec
+                tellus. Phasellus imperdiet elit eu magna dictum, bibendum
+                cursus velit sodales. Donec sed neque eget
+              </p>
+              <div class="test-footer">
+                <img src="images/pepol.jpg" alt="avatar" />
+                <div class="test-meta">
+                  <strong>Eleanor Pena</strong>
+                  <span class="role">Customer</span>
+                </div>
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i
+                  ><i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="test-nav">
+            <button class="nav-left">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button class="nav-right">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section-5">
+      <div class="container">
+        <div class="section-head">
+          <h2>Follow us on Instagram</h2>
+        </div>
+
+        <div class="img-grid">
+          <img
+            src="images/a092562e6419953a4b02a8ef7292fc0b675a12ba.jpg"
+            alt=""
+          />
+
+          <img
+            src="images/a092562e6419953a4b02a8ef7292fc0b675a12ba.jpg"
+            alt=""
+          />
+
+          <img
+            src="images/a092562e6419953a4b02a8ef7292fc0b675a12ba.jpg"
+            alt=""
+          />
+
+          <img
+            src="images/a092562e6419953a4b02a8ef7292fc0b675a12ba.jpg"
+            alt=""
+          />
+          <img
+            src="images/a092562e6419953a4b02a8ef7292fc0b675a12ba.jpg"
+            alt=""
+          />
+        </div>
+      </div>
+    </section>
+    <!-- Footer Section -->
+    <footer class="footer">
+      <div class="container">
+        <!-- Logo and Description -->
+        <div class="footer-section about">
+          <div class="logo">
+            <h2>Ecobazar</h2>
+          </div>
+          <p>
+            Morbi cursus porttitor enim lobortis molestie. Duis gravida turpis
+            dui, eget bibendum magna congue nec.
+          </p>
+          <p class="contact">
+            (219) 555–0114 <span>or</span>
+            <a href="mailto:Proxy@gmail.com">Proxy@gmail.com</a>
+          </p>
+        </div>
+
+        <!-- My Account -->
+        <div class="footer-section">
+          <h3>My Account</h3>
+          <ul>
+            <li><a href="#">My Account</a></li>
+            <li><a href="#">Order History</a></li>
+            <li><a href="#">Shoping Cart</a></li>
+            <li><a href="#">Wishlist</a></li>
+          </ul>
+        </div>
+
+        <!-- Helps -->
+        <div class="footer-section">
+          <h3>Helps</h3>
+          <ul>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Faqs</a></li>
+            <li><a href="#">Terms & Condition</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Categories -->
+        <div class="footer-section">
+          <h3>Categories</h3>
+          <ul>
+            <li><a href="#">Fruit & Vegetables</a></li>
+            <li><a href="#">Meat & Fish</a></li>
+            <li><a href="#">Bread & Bakery</a></li>
+            <li><a href="#">Beauty & Health</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="bottom-bar">
+        <p>Ecobazar eCommerce © 2021. All Rights Reserved</p>
+      </div>
+    </footer>
+  </body>
+</html>
